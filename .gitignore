@@ -5,3 +5,7 @@ dsa.vcxproj.user
 dsa.vcxproj.filters
 dsa.vcxproj
 dsa.sln
+vcpkg/
+vcpkg.json
+/vcpkg_installed
+tests/gtest_tests/gtest_tests.vcxproj
